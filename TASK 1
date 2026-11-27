@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Upload Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            text-align: center;
+            padding: 50px;
+        }
+        .upload-box {
+            background: white;
+            width: 350px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #aaa;
+        }
+        h2 {
+            color: #333;
+        }
+        input {
+            margin: 20px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        img {
+            width: 200px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="upload-box">
+        <h2>Upload Your Image</h2>
+        <input type="file" id="image" accept="image/*">
+        <br>
+        <img id="preview" style="display:none;">
+        <br><br>
+        <button onclick="upload()">Upload</button>
+    </div>
+    <script>
+        function upload() {
+            let file = document.getElementById("image").files[0];
+            if (file) {
+                alert("Image selected successfully!");
+            } else {
+                alert("Please select an image!");
+            }
+        }
+        document.getElementById("image").onchange = function() {
+            let file = this.files[0];
+            if (file) {
+                let reader = new FileReader();
+                reader.onload = function(e) {
+                    let preview = document.getElementById("preview");
+                    preview.src = e.target.result;
+                    preview.style.display = "block";
+                };
+                reader.readAsDataURL(file);
+            }
+        };
+    </script>
+</body>
+</html>
