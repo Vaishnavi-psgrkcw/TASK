@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Creative Multimedia Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #333;
+        }
+        header {
+            background: linear-gradient(90deg, #ff512f, #dd2476);
+            color: white;
+            text-align: center;
+            padding: 35px;
+        }
+        header h1 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+        nav {
+            background: #222;
+            text-align: center;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ffcc00;
+        }
+        .container {
+            width: 85%;
+            margin: 25px auto;
+        }
+        .section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        h2 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #ff512f;
+            padding-bottom: 8px;
+        }
+        p {
+            line-height: 1.8;
+        }
+        img {
+            width: 100%;
+            max-width: 650px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+            display: block;
+            margin: 15px auto;
+        }
+        video {
+            width: 100%;
+            max-width: 650px;
+            border-radius: 12px;
+            display: block;
+            margin: 15px auto;
+        }
+        audio {
+            width: 100%;
+            margin-top: 15px;
+        }
+        ol, ul {
+            padding-left: 35px;
+            line-height: 2;
+        }
+        ol li::marker {
+            color: #e84393;
+            font-weight: bold;
+        }
+        ul li::marker {
+            color: #0984e3;
+        }
+        .links a {
+            display: inline-block;
+            background: #764ba2;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            margin: 8px;
+            border-radius: 8px;
+        }
+        .links a:hover {
+            background: #ff512f;
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1> Creative Multimedia Website</h1>
+        <p>Explore the World of Text, Images, Audio and Video</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#image">Images</a>
+        <a href="#audio">Audio</a>
+        <a href="#video">Video</a>
+        <a href="#lists">Lists</a>
+        <a href="#links">Links</a>
+    </nav>
+    <div class="container">
+        <!-- TEXT SECTION -->
+        <section class="section" id="home">
+            <h2>1. Welcome to Our Website</h2>
+            <p>
+                Welcome to our creative multimedia website!
+                This website demonstrates different HTML
+                elements such as text, images, audio, video,
+                ordered lists, unordered lists and hyperlinks.
+                Multimedia makes websites more interactive,
+                colourful and interesting.
+            </p>
+        </section>
+        <!-- IMAGE SECTION -->
+        <section class="section" id="image">
+            <h2>2. Beautiful Nature Image</h2>
+            <p>Enjoy this beautiful view of nature:</p>
+            <img
+                src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000"
+                alt="Beautiful mountain lake landscape">
+        </section>
+        <!-- AUDIO SECTION -->
+        <section class="section" id="audio">
+            <h2>3. Audio Player </h2>
+            <p>Listen to relaxing background music:</p>
+            <audio controls>
+                <source
+                    src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                    type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </section>
+        <!-- VIDEO SECTION -->
+        <section class="section" id="video">
+            <h2>4. Nature Video </h2>
+            <p>Watch this beautiful nature video:</p>
+            <video controls poster="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000">
+                <source
+                    src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                    type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+        <!-- ORDERED LIST -->
+        <section class="section" id="lists">
+            <h2>5. Ordered List</h2>
+            <p><b>Steps to Create a Website:</b></p>
+            <ol>
+                <li>Learn HTML</li>
+                <li>Learn CSS</li>
+                <li>Add Images</li>
+                <li>Add Audio and Video</li>
+                <li>Create Links</li>
+                <li>Publish the Website</li>
+            </ol>
+        </section>
+        <!-- UNORDERED LIST -->
+        <section class="section">
+            <h2>6. Unordered List</h2>
+            <p><b>HTML Multimedia Elements:</b></p>
+            <ul>
+                <li>Text</li>
+                <li>Image</li>
+                <li>Audio</li>
+                <li>Video</li>
+                <li>Hyperlinks</li>
+            </ul>
+        </section>
+        <!-- LINK SECTION -->
+        <section class="section" id="links">
+            <h2>7. Useful Website Links </h2>
+            <p>Click the links below to visit useful websites:</p>
+            <div class="links">
+                <a href="https://www.google.com" target="_blank">Google</a>
+                <a href="https://www.youtube.com" target="_blank">YouTube</a>
+                <a href="https://www.wikipedia.org" target="_blank">Wikipedia</a>
+                <a href="https://www.w3schools.com" target="_blank">W3Schools</a>
+            </div>
+        </section>
+    </div>
+    <footer>
+        <p>© 2026 Creative Multimedia Website</p>
+        <p>Designed Using HTML and CSS</p>
+        <p>Thank You for Visiting! </p>
+    </footer>
+</body>
+</html>
